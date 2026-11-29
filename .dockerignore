@@ -31,3 +31,6 @@ app/assets/builds/*
 # Editor configuration
 .vscode/
 .idea/
+
+# Deployment artifacts
+deployment.tar.gz

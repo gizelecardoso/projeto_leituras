@@ -17,3 +17,8 @@ output "ecr_repository_url" {
   description = "ECR repository URL"
   value       = aws_ecr_repository.app.repository_url
 }
+
+output "deployment_bucket_name" {
+  description = "S3 bucket used to store deployment artifacts"
+  value       = aws_s3_bucket.deployment.id
+}
