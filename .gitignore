@@ -55,3 +55,6 @@
 *.tfplan
 crash.log
 crash.*.log
+
+# Deployment artifacts
+deployment.tar.gz
